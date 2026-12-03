@@ -1,0 +1,184 @@
+{
+  "fps": 60,
+  "bpm": 120,
+  "width": 1920,
+  "height": 1080,
+  "duration": 180,
+  "transition": {
+    "type": "crossfade",
+    "duration": 0.6
+  },
+  "hud": {
+    "enabled": true,
+    "safeMargin": 64,
+    "accent": "#d4af7a"
+  },
+  "scenes": [
+    {
+      "id": "scene00_manifesto",
+      "mode": "canvas2d",
+      "from": 0,
+      "to": 6,
+      "hud": false,
+      "transitionOut": {
+        "type": "flash",
+        "duration": 0.42,
+        "color": "#fff8ea"
+      }
+    },
+    {
+      "id": "scene01_street_v2",
+      "mode": "three",
+      "from": 6,
+      "to": 22,
+      "hud": {
+        "tag": "ACT 01 · ACOUSTIC",
+        "title": "声波多普勒起源",
+        "en": "WAVEFRONT COMPRESSION & RAREFACTION",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "matchcut",
+        "duration": 0.7
+      }
+    },
+    {
+      "id": "scene02_orbit",
+      "mode": "three",
+      "from": 22,
+      "to": 44,
+      "hud": {
+        "tag": "ACT 02 · BDS-3 MEO",
+        "title": "北斗轨道电磁波前",
+        "en": "21,528 KM ORBIT · 3.78 KM/S · SCALE 4.38",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "crossfade",
+        "duration": 0.8
+      }
+    },
+    {
+      "id": "scene03_relativity",
+      "mode": "three",
+      "from": 44,
+      "to": 68,
+      "hud": {
+        "tag": "ACT 03 · RELATIVITY",
+        "title": "相对论原子钟频偏",
+        "en": "SPACETIME METRIC · +39.48 US/DAY NET SHIFT",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "flash",
+        "duration": 0.45,
+        "color": "#e1e3e6"
+      }
+    },
+    {
+      "id": "scene04_scurve",
+      "mode": "canvas2d",
+      "from": 68,
+      "to": 92,
+      "hud": {
+        "tag": "ACT 04 · ZENITH PASS",
+        "title": "双频过境S型演化",
+        "en": "B1C 1575.42 MHZ · -0.797 HZ/S AT ZENITH",
+        "corner": "bl",
+        "theme": "light"
+      },
+      "transitionOut": {
+        "type": "matchcut",
+        "duration": 0.6
+      }
+    },
+    {
+      "id": "scene05_foursat",
+      "mode": "three",
+      "from": 92,
+      "to": 116,
+      "hud": {
+        "tag": "ACT 05 · 4-SAT WLS",
+        "title": "四星联合三维测速",
+        "en": "DIRECTION COSINE MATRIX · 1-5 CM/S PRECISION",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "crossfade",
+        "duration": 0.7
+      }
+    },
+    {
+      "id": "scene06_acquisition",
+      "mode": "three",
+      "from": 116,
+      "to": 140,
+      "hud": {
+        "tag": "ACT 06 · ACQUISITION",
+        "title": "二维捕获与滤波",
+        "en": "2D TIME-FREQUENCY SEARCH & HATCH SMOOTHING",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "crossfade",
+        "duration": 0.6
+      }
+    },
+    {
+      "id": "scene07_antispoof",
+      "mode": "three",
+      "from": 140,
+      "to": 164,
+      "hud": {
+        "tag": "ACT 07 · INTEGRITY",
+        "title": "多普勒反欺骗盾",
+        "en": "ANTI-SPOOFING MATRIX & SMART MINE TOPOLOGY",
+        "corner": "bl"
+      },
+      "transitionOut": {
+        "type": "matchcut",
+        "duration": 0.8
+      }
+    },
+    {
+      "id": "scene08_endcard",
+      "mode": "canvas2d",
+      "from": 164,
+      "to": 180,
+      "hud": false
+    }
+  ],
+  "subtitles": [
+    { "from": 0.8, "to": 4.8, "text": "从日常声响到大国北斗，解码多普勒效应" },
+    { "from": 7.0, "to": 10.2, "text": "声源高速逼近，前方波前受压变密" },
+    { "from": 10.2, "to": 13.5, "text": "接收频率升高，听觉音调随之变尖" },
+    { "from": 14.5, "to": 17.6, "text": "波源远离时波前拉伸，频率降低" },
+    { "from": 17.6, "to": 20.8, "text": "同一物理规律，正主宰着浩瀚太空" },
+    { "from": 23.5, "to": 27.0, "text": "北斗高21528公里，轨径比4.38" },
+    { "from": 27.0, "to": 30.5, "text": "星体正以3.78公里每秒高速巡航" },
+    { "from": 32.0, "to": 36.8, "text": "星地相对高速运动，挤压L波段电磁波前" },
+    { "from": 36.8, "to": 41.5, "text": "逼近测站呈高频蓝移，越顶远去转红移" },
+    { "from": 45.5, "to": 50.0, "text": "高轨引力势较弱，原子钟发生引力蓝移" },
+    { "from": 50.0, "to": 54.5, "text": "广义相对论效应使星钟每天快46.35微秒" },
+    { "from": 56.0, "to": 61.0, "text": "狭义慢6.87微秒，净快39.48微秒" },
+    { "from": 61.0, "to": 66.0, "text": "若不预调频偏，日差达11.84公里" },
+    { "from": 70.0, "to": 74.5, "text": "卫星过境全程，频移沿反对称S型曲线演进" },
+    { "from": 74.5, "to": 79.0, "text": "正天顶时刻视线垂直速度，频移精确过零" },
+    { "from": 80.5, "to": 85.2, "text": "B1C静态最大频移±4.54千赫兹" },
+    { "from": 85.2, "to": 90.0, "text": "过顶变化率达-0.797赫兹每秒" },
+    { "from": 94.0, "to": 98.5, "text": "接收机需同步锁定至少四颗北斗卫星频移" },
+    { "from": 98.5, "to": 103.0, "text": "本地晶振频漂与三维速度构成四元未知量" },
+    { "from": 104.5, "to": 109.2, "text": "联立方向余弦观测矩阵，实时解耦晶振频漂" },
+    { "from": 109.2, "to": 114.0, "text": "直测19cm载波，实现厘米每秒级测速" },
+    { "from": 118.0, "to": 122.5, "text": "信号低至-130dBm，深埋噪声下" },
+    { "from": 122.5, "to": 127.0, "text": "码相位与多普勒二维网格捕获峰值，精准剥离" },
+    { "from": 128.5, "to": 133.2, "text": "多普勒时间积分，构建Hatch滤波" },
+    { "from": 133.2, "to": 138.0, "text": "无需整周模糊度解算，伪距噪声平滑至分米级" },
+    { "from": 142.0, "to": 146.5, "text": "地面单天线欺骗源，伪造信号皆来自同一方向" },
+    { "from": 146.5, "to": 151.0, "text": "无法复现真实星座空间多普勒几何投影规律" },
+    { "from": 152.5, "to": 157.2, "text": "比对多普勒新息残差，毫秒拦截欺骗" },
+    { "from": 157.2, "to": 162.0, "text": "精准护航矿区无人装备复杂遮挡下安全运行" },
+    { "from": 165.5, "to": 170.2, "text": "从相对论校准到厘米测速，多普勒赋能北斗" },
+    { "from": 170.2, "to": 175.0, "text": "经典物理托举大国重器，感谢观看" }
+  ]
+}

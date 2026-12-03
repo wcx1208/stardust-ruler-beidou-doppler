@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frames Render Engine</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #stage {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/vendor/three.module.js",
+    "three/addons/": "/vendor/three-addons/",
+    "p5": "/vendor/p5.esm.min.js",
+    "p5.brush": "/vendor/p5.brush.esm.js"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<script type="module">
+import { init } from '/src/main.js';
+init()
+  .then(() => { window.__ready = true; })
+  .catch((e) => {
+    console.error(e);
+    window.__lastError = String((e && e.stack) || e);
+    window.__ready = true;
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "name": "stardust-ruler-beidou-doppler",
+  "version": "1.0.0",
+  "description": "Code-driven 4K60 documentary visualization of the Doppler Effect in the BeiDou-3 Navigation Satellite System",
+  "main": "src/main.js",
+  "scripts": {
+    "preview": "node tools/serve.mjs",
+    "shot": "node tools/shot.mjs",
+    "sheet": "node tools/sheet.mjs",
+    "render": "node tools/render.mjs",
+    "qa": "python tools/qa.py",
+    "narration": "python audio/make_narration_all.py",
+    "score": "python audio/make_cinema_score.py",
+    "sfx": "python audio/make_vibe_sfx.py",
+    "mix": "python audio/mix.py",
+    "encode": "node tools/encode.mjs"
+  },
+  "keywords": [
+    "beidou",
+    "doppler-effect",
+    "threejs",
+    "blender-cycles",
+    "scientific-visualization",
+    "procedural-animation"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "p5": "^2.4.0",
+    "p5.brush": "^3.0.0",
+    "puppeteer-core": "^25.18.1",
+    "three": "^0.187.0"
+  }
+}

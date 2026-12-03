@@ -1,0 +1,44 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Rendered frames, video masters & preview sheets
+frames/
+frames60*/
+output/
+sheets/
+*.mp4
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Audio binaries (scripts only in repo)
+*.wav
+*.mp3
+*.flac
+*.aac
+audio/clips/
+
+# Large 3D / HDRI / Earth texture / AI weight assets
+assets/
+inputs/
+blender_renders/
+weights/
+*.hdr
+*.exr
+*.tif
+*.tiff
+*.glb
+*.gltf
+*.blend
+*.pth
+*.safetensors
+*.onnx
+*.tar.gz
+*.zip
